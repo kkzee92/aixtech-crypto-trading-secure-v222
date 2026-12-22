@@ -1,0 +1,20 @@
+# Example configuration - copy to settings.yaml and customize
+# Never commit real API keys or secrets
+
+api:
+  coingecko_base: "https://api.coingecko.com/api/v3"
+  timeout: 10
+  max_retries: 3
+
+security:
+  enable_anomaly_detection: true
+  log_level: INFO
+  rate_limit_awareness: true
+
+strategies:
+  btc:
+    rsi_period: 14
+    ma_short: 20
+    ma_long: 50
+  eth:
+    relative_strength_window: 24
